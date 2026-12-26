@@ -483,3 +483,4 @@ $('r2pBack').onclick=()=>{show('start')};$('r2List').onclick=()=>{r2area=null;r2
 $('r2Home').onclick=()=>{r2Pick()};$('r2Home').textContent='Back to the areas';
 $('r2Redo').onclick=()=>{if(r2area){r2list().filter(d=>d.ar===r2area).forEach(d=>delete r2[d.i]);ls.set('vz_r2',r2);r2Start(r2area)}else{r2={};ls.set('vz_r2',r2);r2Pick()}};
 </script></body></html>
+<script src="visit.js"></script>
