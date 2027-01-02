@@ -1,1 +1,1 @@
-var s=document.createElement('script');s.src='venuedays%202.js?v='+Date.now();document.body.appendChild(s);
+(async()=>{const n=['venuedays.js'].concat([2,3,4,5,6,7,8,9].map(i=>'venuedays%20'+i+'.js'));let best=null;await Promise.all(n.map(async f=>{try{const r=await fetch(f+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;const t=await r.text();const m=t.match(/\/\*VDV:(\d+)\*\//);const v=m?+m[1]:0;if(!best||v>best.v)best={v,t}}catch(e){}}));if(!best)return;const s=document.createElement('script');s.textContent=best.t;document.body.appendChild(s)})();
